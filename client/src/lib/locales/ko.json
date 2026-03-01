@@ -1,0 +1,39 @@
+{
+    "common": {
+        "startEngine": "엔진 시작",
+        "killSwitch": "긴급 정지 (킬 스위치)",
+        "algoEngineStarted": "알고리즘 엔진 시작됨",
+        "killSwitchActivated": "긴급 정지 활성화됨",
+        "totalEquity": "총 자산",
+        "dailyPnL": "일일 손익",
+        "latency": "대기시간",
+        "dbSynced": "동기화됨",
+        "fixApi": "FIX API",
+        "connected": "연결됨",
+        "offline": "오프라인"
+    },
+    "dashboard": {
+        "modelPerformance": "모델 성과 지표",
+        "riskManagement": "리스크 관리 감시자",
+        "quantSignalMatrix": "퀀트 신호 매트릭스",
+        "liveMarketFeed": "실시간 마켓 피드",
+        "executionLog": "실행 파이프라인 로그",
+        "aiReasoning": "AI 분석 근거",
+        "confidence": "AI 신뢰도",
+        "targetPrice": "목표가 (TP)",
+        "stopLoss": "손절가 (SL)",
+        "factorWeights": "요인 가중치 (LLM 추출)",
+        "modelRecommendation": "모델 권장 사항",
+        "waitingForSignal": "AI 신호 대기 중... ENGINE START 또는 GEN SIGNAL 클릭",
+        "engineIsolated": "실행 엔진 격리됨",
+        "engineIsolatedDesc": "AI 분석(Gemini)과 실행 엔진이 분리되어 있습니다. 환각 현상으로 인한 오류는 하드코딩된 리스크 파라미터에 의해 차단됩니다."
+    },
+    "metrics": {
+        "sharpeRatio": "샤프 지수",
+        "maxDrawdown": "최대 낙폭 (MDD)",
+        "winRate": "승률",
+        "ytdReturn": "연간 수익률 (YTD)",
+        "profitFactor": "프로익 팩터",
+        "usedMargin": "사용 증거금"
+    }
+}

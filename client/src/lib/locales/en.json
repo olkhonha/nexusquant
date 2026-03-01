@@ -1,0 +1,39 @@
+{
+    "common": {
+        "startEngine": "START ENGINE",
+        "killSwitch": "KILL SWITCH",
+        "algoEngineStarted": "Algo Engine STARTED",
+        "killSwitchActivated": "Kill Switch ACTIVATED",
+        "totalEquity": "Total Equity",
+        "dailyPnL": "Daily P&L",
+        "latency": "LATENCY",
+        "dbSynced": "SYNCED",
+        "fixApi": "FIX API",
+        "connected": "CONNECTED",
+        "offline": "OFFLINE"
+    },
+    "dashboard": {
+        "modelPerformance": "Model Performance",
+        "riskManagement": "Risk Management Guard",
+        "quantSignalMatrix": "Quant Signal Matrix",
+        "liveMarketFeed": "Live Market Feed",
+        "executionLog": "Execution Pipeline Log",
+        "aiReasoning": "AI Reasoning",
+        "confidence": "AI Confidence",
+        "targetPrice": "Target Price (TP)",
+        "stopLoss": "Hard Stop Loss (SL)",
+        "factorWeights": "Factor Weights (LLM Extracted)",
+        "modelRecommendation": "Model Recommendation",
+        "waitingForSignal": "Waiting for AI signal... Click ENGINE START or GEN SIGNAL",
+        "engineIsolated": "ENGINE ISOLATED",
+        "engineIsolatedDesc": "AI analysis (Gemini) and execution engine are separated. Hallucination-driven errors are blocked by hardcoded risk parameters."
+    },
+    "metrics": {
+        "sharpeRatio": "SHARPE RATIO",
+        "maxDrawdown": "MAX DRAWDOWN",
+        "winRate": "WIN RATE",
+        "ytdReturn": "YTD RETURN",
+        "profitFactor": "PROFIT FACTOR",
+        "usedMargin": "USED MARGIN"
+    }
+}
